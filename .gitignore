@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Builds and test output
+.next/
+dist/
+build/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+
+# Local Convex state
+.convex/
+convex/_generated/
+
+# Local agent/tooling state
+.claude/
+.codex/
+.agents/
+.cursor/
+.agent/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!.env*.example
+
+# OS/editor noise
+.DS_Store
+*.log

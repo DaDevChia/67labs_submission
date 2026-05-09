@@ -1,0 +1,13 @@
+.next
+node_modules
+playwright-report
+test-results
+.env.local
+.env*.local
+convex/_generated
+*.tsbuildinfo
+.convex
+.env
+.env.*
+!.env.example
+!.env*.example
